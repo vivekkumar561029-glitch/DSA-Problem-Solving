@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0303-range-sum-query-immutable) |
+| [0933-number-of-recent-calls](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 ## Math
 |  |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0933-number-of-recent-calls](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
 ## Linked List
 |  |
@@ -141,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
+## Queue
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
