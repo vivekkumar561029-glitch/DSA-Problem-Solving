@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0931-minimum-falling-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/1352-product-of-the-last-k-numbers) |
+| [2073-time-needed-to-buy-tickets](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/2073-time-needed-to-buy-tickets) |
 ## Binary Search
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0412-fizz-buzz) |
+| [2073-time-needed-to-buy-tickets](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/2073-time-needed-to-buy-tickets) |
 | [3360-stone-removal-game](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/3360-stone-removal-game) |
 ## Hash Table
 |  |
@@ -147,4 +149,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/0933-number-of-recent-calls) |
+| [2073-time-needed-to-buy-tickets](https://github.com/vivekkumar561029-glitch/DSA-Problem-Solving/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
